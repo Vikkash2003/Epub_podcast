@@ -1,0 +1,59 @@
+{
+  "metadata": {
+    "source_file": "data/input\\karl max.epub",
+    "total_raw_chapters": 10,
+    "extracted_at": "20260106_204057"
+  },
+  "chapters": [
+    {
+      "title": "The Communist Manifesto",
+      "word_count": 46,
+      "id": "chapter_1"
+    },
+    {
+      "title": "Contents",
+      "word_count": 488,
+      "id": "chapter_2"
+    },
+    {
+      "title": "I. BOURGEOIS AND PROLETARIANS",
+      "word_count": 4655,
+      "id": "chapter_3"
+    },
+    {
+      "title": "II. PROLETARIANS AND COMMUNISTS",
+      "word_count": 3441,
+      "id": "chapter_4"
+    },
+    {
+      "title": "III. SOCIALIST AND COMMUNIST LITERATURE",
+      "word_count": 268,
+      "id": "chapter_5"
+    },
+    {
+      "title": "1. REACTIONARY SOCIALISM",
+      "word_count": 2051,
+      "id": "chapter_6"
+    },
+    {
+      "title": "2. CONSERVATIVE, OR BOURGEOIS, SOCIALISM",
+      "word_count": 689,
+      "id": "chapter_7"
+    },
+    {
+      "title": "3. CRITICAL-UTOPIAN SOCIALISM AND COMMUNISM",
+      "word_count": 1442,
+      "id": "chapter_8"
+    },
+    {
+      "title": "IV. POSITION OF THE COMMUNISTS IN RELATION TO THE VARIOUS EXISTING OPPOSITION PARTIES",
+      "word_count": 1065,
+      "id": "chapter_9"
+    },
+    {
+      "title": "THE FULL PROJECT GUTENBERG LICENSE",
+      "word_count": 2697,
+      "id": "chapter_10"
+    }
+  ]
+}
